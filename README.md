@@ -23,6 +23,40 @@ safety stock optimization in modern manufacturing.
 - Comparative performance analysis
 - Research publications and references
 
+## Research Collaboration and Independent Validation
+
+ASYSIA welcomes researchers, academics, developers, and supply chain professionals to independently evaluate and improve Garg's Principle.
+
+### Explore the Research
+
+- [ASYSIA Research Website](https://garg.asysiallc.com/)
+- [Interactive Six-Scenario Simulator](https://garg.asysiallc.com/)
+- [Reproduction Guide and Public Datasets](https://garg.asysiallc.com/reproduction.html)
+- [Research Collaboration Page](https://garg.asysiallc.com/collaborate.html)
+
+### Collaborate on GitHub
+
+- [Independent Validation](https://github.com/dineshgarg123/garg-principle/discussions) — Share independent reproduction results, comparisons, and discrepancies.
+- [Research Questions](https://github.com/dineshgarg123/garg-principle/discussions) — Discuss methodology, demand forecasting, and adaptive safety stock.
+- [Improvement Proposals](https://github.com/dineshgarg123/garg-principle/discussions) — Suggest enhancements and new research directions.
+- [GitHub Issues](https://github.com/dineshgarg123/garg-principle/issues) — Report reproducible problems and documentation errors.
+- [Pull Requests](https://github.com/dineshgarg123/garg-principle/pulls) — Propose changes to publicly available project materials.
+
+### Contributor Resources
+
+- [Contribution Guidelines](CONTRIBUTING.md)
+- [Reproducibility Guide](REPRODUCIBILITY.md)
+- [Public Scenario Inputs](https://garg.asysiallc.com/resources/scenario-inputs.csv)
+- [Published Validation Results](https://garg.asysiallc.com/resources/validation.csv)
+
+### Research Integrity
+
+Both confirming and contradictory findings are welcome. Independent results must include sufficient methodology, assumptions, and supporting evidence for review.
+
+The public repository currently focuses on research documentation and collaboration. The complete private research engine and unpublished patent implementations are not publicly released.
+
+**ASYSIA — Adaptive Supply Chain Intelligence**
+
 ## Author
 
 Dinesh Kumar Garg
